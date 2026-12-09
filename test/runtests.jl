@@ -17,4 +17,5 @@ using DifferentialGamesBase
     include("game_building_tests.jl")
     include("inverse_game_building_tests.jl")
     include("ltv_tests.jl")
+    include("test_pomdps_ext.jl")
 end
